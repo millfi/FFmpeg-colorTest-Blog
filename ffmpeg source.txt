@@ -1,0 +1,2 @@
+https://github.com/BtbN/FFmpeg-Builds/releases -> Auto-Build 2026-03-09 13:15 -> ffmpeg-n8.0.1-76-gfa4ee7ab3c-win64-lgpl-shared-8.0.zip
+ sha256:b7f26f7dd308a34f76c1a039d498d4902e7def615d36d664d71ceb0e8a66aefc
